@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- declaracion xml: version y codificacion-->
+<catalogo>
+    <producto>
+        <nombre>SmartPhone XYZ </nombre>
+        <descipcion>un smartphone avanzado con exelente caracteristicas</descipcion> 
+        <precio>499.99</precio>
+        <caracteristicas>
+            <caractersitica> nombre= "pantalla" >5.5 pulgadas</caractersitica>
+            <caractersitica> nombre= "procesador" >SnapDragon 855</caractersitica>
+            <caractersitica> nombre= "memoria ram" >6 GB</caractersitica>
+    </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>Tablet ABC</nombre>
+        <descripcion>Una tablet versatil para el trabajo y el entretenimiento</descripcion>
+        <precio>299.99</precio>
+        <caracteristicas>
+            <caracteristica nombre="Pantalla">10.1 pulgadas</caracteristica>
+            <caracteristica nombre="Procesador">Intel Core i5</caracteristica>
+            <caracteristica nombre="Memoria interna">128 GB</caracteristica>
+            <caracteristica nombre="Sistema operativo">Android 10</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>Laptop HP Victus 15-fa1093dx</nombre>
+        <descripcion>Laptop Gamer de alto rendimiento ideal para videojuegos y tareas exigentes de diseno .</descripcion>
+        <precio>6499.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Procesador">Intel Core i5-12450H</caracteristica>
+            <caracteristica nombre="Memoria RAM">8 GB DDR4</caracteristica>
+            <caracteristica nombre="Tarjeta de Video">NVIDIA GeForce RTX 3050 6GB</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <producto>
+        <nombre>Monitor Gamer Asus TUF Gaming VG249Q1A</nombre>
+        <descripcion>Monitor para eSports con alta tasa de refresco y tiempo de respuesta ultra rapido .</descripcion>
+        <precio>1650.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Tamano de Pantalla">23.8 pulgadas Full HD</caracteristica>
+            <caracteristica nombre="Tasa de Refresco">165 Hz</caracteristica>
+            <caracteristica nombre="Tiempo de Respuesta">1 ms MPRT</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <producto>
+        <nombre>Teclado Mecanico Redragon Kumara K552</nombre>
+        <descripcion>Teclado mecanico compacto TKL con retroiluminacion RGB y switches de alta durabilidad .</descripcion>
+        <precio>375.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Tipo de Switch">Outemy Red (Lineal)</caracteristica>
+            <caracteristica nombre="Formato">Tenkeyless (TKL - 87 teclas)</caracteristica>
+            <caracteristica nombre="Iluminacion">RGB Chroma configurable</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <producto>
+        <nombre>Mouse Logitech G502 HERO</nombre>
+        <descripcion>Mouse gamer de alta precision con sensor HERO 25K y pesas ajustables .</descripcion>
+        <precio>450.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Sensor">HERO 25K</caracteristica>
+            <caracteristica nombre="DPI Maximo">25,600 DPI</caracteristica>
+            <caracteristica nombre="Botones Programables">11 botones</caracteristica>
+            </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>Audifonos HyperX Cloud II</nombre>
+        <descripcion>Diadema Gamer con sonido envolvente 7.1 virtual y almohadillas de espuma viscoelastica .</descripcion>
+        <precio>699.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Conectividad">USB / Jack 3.5mm</caracteristica>
+            <caracteristica nombre="Audio">Sonido Envolvente Virtual 7.1</caracteristica>
+            <caracteristica nombre="Microfono">Desmontable con cancelacion de ruido</caracteristica>
+        </caracteristicas>
+    </producto>
+
+        <producto>
+        <nombre>Silla Gamer Cougar Armor Titan PRO</nombre>
+        <descripcion>Silla ergonomica de gama alta disenada para brindar el maximo confort durante largas sesiones .</descripcion>
+        <precio>2850.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Capacidad de Carga">Hasta 160 kg</caracteristica>
+            <caracteristica nombre="Material">Piel sintetica de PVC transpirable</caracteristica>
+            <caracteristica nombre="Reposabrazos">Ajustables en 4D</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <producto>
+        <nombre>Disco Duro Solido SSD Kingston NV2 1TB NVMe</nombre>
+        <descripcion>Unidad de almacenamiento en estado solido M.2 de alta velocidad Gen 4x4 .</descripcion>
+        <precio>525.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Capacidad">1 TB</caracteristica>
+            <caracteristica nombre="Velocidad de Lectura">3500 MB/s</caracteristica>
+            <caracteristica nombre="Factor de Forma">M.2 2280 NVMe</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <producto>
+        <nombre>Tarjeta Madre ASUS Prime B550M-A WiEi II</nombre>
+        <descripcion>Placa base para procesadores AMD Ryzen con conectividad WiEi y PCIe 4.0 .</descripcion>
+        <precio>1150.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Socket">AMD AM4</caracteristica>
+            <caracteristica nombre="Conectividad">Wi-Fi 6 y Bluetooth 5.2</caracteristica>
+            <caracteristica nombre="Soporte RAM">4x DDR4 hasta 128 GB</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>Procesador AMD Ryzen 7 5700X</nombre>
+        <descripcion>Procesador de 8 nucleos sin graficos integrados, excelente para multitarea y gaming .</descripcion>
+        <precio>1890.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Nucleos / Hilos">8 nucleos y 16 hilos</caracteristica>
+            <caracteristica nombre="Frecuencia Turbo">Hasta 4.6 GHz</caracteristica>
+            <caracteristica nombre="Cache L3">32 MB</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <producto>
+        <nombre>Fuente de Poder Corsair RM750e 750W 80 Plus Gold</nombre>
+        <descripcion>Fuente de alimentacion modular eficiente y silenciosa compatible con ATX 3.0 .</descripcion>
+        <precio>1120.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Potencia">750 Watts</caracteristica>
+            <caracteristica nombre="Certificacion">80 PLUS Gold</caracteristica>
+            <caracteristica nombre="Cableado">100% Modular</caracteristica>
+        </caracteristicas>
+    </producto>
+</catalogo>

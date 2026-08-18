@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<empleados>
+    <empleado>
+        <nombre>Ana</nombre>
+        <apellido>Garcia</apellido>
+        <edad>30</edad>
+        <departamento>Ventas</departamento>
+        <cargo>Ejecutivo de ventas</cargo>
+    </empleado>
+    <empleado>
+        <nombre>Luis</nombre>
+        <apellido>Rodriguez</apellido>
+        <edad>45</edad>
+        <departamento>Finanzas</departamento>
+        <cargo>Analista financiero</cargo>
+    </empleado>
+    <empleado>
+        <nombre>Maria</nombre>
+        <apellido>López</apellido>
+        <edad>28</edad>
+        <departamento>Marketing</departamento>
+        <cargo>Especialista en redes sociales</cargo>
+    </empleado>
+     <empleado>
+        <nombre>leslie</nombre>
+        <apellido>Velázquez</apellido>
+        <edad>17</edad>
+        <departamento>informatica</departamento>
+        <cargo>Especialista en programacion</cargo>
+    </empleado>
+     <empleado>
+        <nombre>Davis</nombre>
+        <apellido>Sanchez</apellido>
+        <edad>17</edad>
+        <departamento>informatica</departamento>
+        <cargo>Especialista en programacion </cargo>
+    </empleado>
+     <empleado>
+        <nombre>Sara</nombre>
+        <apellido></apellido>
+        <edad>19</edad>
+        <departamento>informatica</departamento>
+        <cargo>Especialista en base de datos</cargo>
+    </empleado>
+
+
+
+</empleados>

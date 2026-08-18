@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- declaracion xml: version y codificacion-->
+<catalogo> <!-- elemento raqiz unico del doocumento-->
+ <libro> id="bk101"> <!-- elemento hijo con atributo 'id'-->
+    <titulo> programcion en java</titulo> <!-- el texto del titulo-->
+    <autor> Maria Jose</autor> <!-- autor del libro -->
+    <precio moneda="USD">25.50 </precio> <!-- elemento con atributo y contenido numerico -->
+    <publicacion>2026-09-01</publicacion> <!-- fecha en formato ISO 8601-->
+ </libro>
+</catalogo>

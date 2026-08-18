@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- declaracion xml: version y codificacion-->
+<libros>
+    <libro titulo="cien años de soledad" autor="Gabriel García Márquez" año="1967"/>
+    <libro titulo="1984" autor="George Orwell" año="1949"/>
+    <libro titulo="El gran Gatsby" autor="F. Scott Fitzgerald" año="1925"/>
+    <libro titulo="Don Quijote de la Mancha" autor="Miguel de Cervantes" año="1605"/>
+    <libro titulo="Orgullo y prejuicio" autor="Jane Austen" año="1813"/>
+    <libro titulo="Crimen y castigo" autor="Fiódor Dostoyevski" año="1866"/>
+    <libro titulo="El principito" autor=" Antoine de Saint-Exupéry" año="1943"/>
+    <libro titulo="Rayuela" autor=" Julio Cortázar" año="1963"/>
+    <libro titulo="Matar a un ruiseñor" autor="Harper Lee" año=" 1960"/>
+    <libro titulo="Fahrenheit 451" autor="Ray Bradbury" año="1953"/>
+    <libro titulo="Pedro Páramo " autor="Juan Rulfo " año="1955"/>
+    <libro titulo="La sombra del viento" autor=" Carlos Ruiz Zafón " año="2001"/>
+    <libro titulo="Ficciones" autor="Jorge Luis Borges" año="1944"/>
+</libros>
